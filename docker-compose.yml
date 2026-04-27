@@ -1,0 +1,12 @@
+version: '3.8'
+
+services:
+  smartai:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./uploads:/app/uploads
+    environment:
+      - HF_TOKEN=${HF_TOKEN}
+    command: python app.py

@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SmartAI - Free AI with File Upload</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🤖 SmartAI</h1>
+            <p>Free AI that analyzes your files</p>
+        </header>
+
+        <main>
+            <!-- File Upload Section -->
+            <section class="upload-section">
+                <h2>📁 Upload Files</h2>
+                <div class="upload-area" id="uploadArea">
+                    <p>Drag files here or click to upload</p>
+                    <input type="file" id="fileInput" multiple hidden>
+                </div>
+                <div id="fileList" class="file-list"></div>
+            </section>
+
+            <!-- Chat Section -->
+            <section class="chat-section">
+                <h2>💬 Ask SmartAI</h2>
+                <div class="chat-box" id="chatBox"></div>
+                <div class="input-area">
+                    <input type="text" id="chatInput" placeholder="Ask me anything...">
+                    <button onclick="sendMessage()">Send</button>
+                </div>
+            </section>
+
+            <!-- Analysis Section -->
+            <section class="analysis-section">
+                <h2>📊 File Analysis</h2>
+                <select id="fileSelect" onchange="analyzeFile()">
+                    <option value="">Select a file to analyze</option>
+                </select>
+                <div id="analysisResult" class="result-box"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="/static/script.js"></script>
+</body>
+</html>
